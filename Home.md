@@ -2,4 +2,4 @@
 
 
 - Documentación en <a href="#">español</a>.
-- <a href="#">English</a> documentation
+- <a href="#">English</a> documentation.
