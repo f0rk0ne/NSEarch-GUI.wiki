@@ -35,7 +35,7 @@ La versión de consola de la aplicación tiene los siguientes comandos:
  │                                                                           │ 
  ├───────────────────────────────────────────────────────────────────────────┤ 
  │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
+ │              Email:🙎jko@dragonjar.org   🙎www.dragonjar.org              │ 
  ╰───────────────────────────────────────────────────────────────────────────╯ 
 nsearch🐉️> help search
 Plugins de Nsearch                                           
