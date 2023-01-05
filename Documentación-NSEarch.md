@@ -1,4 +1,4 @@
-<h1>Documentación NSEarch</h1>
+<h1>Motor de búsqueda de scripts Nmap</h1>
 <br>
 <p aling="justify">A continuación encuentra una descripción de las funcionalidades de la aplicación.</p>
 
