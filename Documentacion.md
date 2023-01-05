@@ -426,7 +426,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 - [x] Activar la animación de la pantalla Splash
 
 <br>
-<h3 id="Configuración"></h3>
+<h3 id="Configuracion">Configuración</h3>
 <br>
 <p align="center">
     <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732405-26109d10-4381-4621-ad87-2a33380d79bd.png#gh-dark-mode-only"/>
