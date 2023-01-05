@@ -6,8 +6,30 @@
 - <a href="#gui">NSEarch GUI</a>
 
 <h2 id="console">Consola</h2>
+<br>
+<h3>Ejecución</h3>
 
+Iniciar NSEarch en modo consola.
+
+```
+./nsearch
+o
+source NSEarchEnv/bin/activate
+python3.x nsearch.py
+deactivate
+```
+
+Cuando se ejecuta el comando update scripts o en algunos escaneos de Nmap es necesario iniciar la aplicación con privilegios de administrador.
+
+```
+./nsearch_root
+o
+sudo -E env PATH=$PATH ./nsearch
+```
+
+<br>
 La versión de consola de la aplicación tiene los siguientes comandos:
+<br>
 
 - <a href="#search">search</a>
 - <a href="#addfav">addfav</a>
@@ -383,12 +405,33 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 <br>
 <h3 id="last">last</h3>
-<p align="justify"></p>
+<p align="justify">Ejecuta el último comando.</p>
 <br>
-
-<br>
-<h3 id=""></h3>
-<p align="justify"></p>
+<h3 id="clear">Clear</h3>
+<p align="justify">Limpia la salida de la consola.</p>
 <br>
 
 <h2 id="gui">GUI</h2>
+<br>
+<p align="justify">La interfaz gráfica brinda al usuario la posibilidad de visualizar la ayuda de los scripts y administrar los favoritos desde una ventana.</p>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/210681018-e1e8a374-74fd-49ae-bc51-7b0a72ddabb4.png" title="NSEarch GUI"/>
+<br>
+<p align="justify">La GUI fue escrita en PySide6, por lo cual se pueden configurar ciertas opciones para obtener mayor nivel de personalización de la interfaz, por ejemplo:</p>
+<br>
+
+- [x] Configurar el idioma
+- [x] Configurar el tema
+- [x] Configurar la posición del titulo de los paneles
+- [x] Activar la animación de la pantalla Splash
+
+<br>
+<h3 id="Configuración"></h3>
+<br>
+<p align="center">
+    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732405-26109d10-4381-4621-ad87-2a33380d79bd.png#gh-dark-mode-only"/>
+    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732401-998a2bbd-e1e5-4bd7-9bc4-ea03b699ebd0.png#gh-light-mode-only"/>
+</p>
+
+<p align="justify"></p>
+<p align="justify"></p>
