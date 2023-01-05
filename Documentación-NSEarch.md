@@ -430,8 +430,8 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 - [x] Configurar el idioma
 - [x] Configurar el tema
-- [x] Buscar al teclear
-- [x] La opción de búsqueda
+- [x] Activar buscar al teclear
+- [x] Seleccionar la opción de búsqueda
 - [x] Activar la animación de la pantalla inicial
 - [x] Configurar la posición del titulo de los paneles
 - [x] Visualizar la ayuda de los scripts NSE en una sola pestaña
