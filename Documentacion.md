@@ -417,21 +417,57 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <br>
 <img src="https://user-images.githubusercontent.com/77067446/210681018-e1e8a374-74fd-49ae-bc51-7b0a72ddabb4.png" title="NSEarch GUI"/>
 <br>
-<p align="justify">La GUI fue escrita en PySide6, por lo cual se pueden configurar ciertas opciones para obtener mayor nivel de personalización de la interfaz, por ejemplo:</p>
+<h3 id="Configuracion">Configuración</h3>
+<br>
+<p align="justify">La GUI fue escrita en PySide6, por lo cual se pueden configurar varias opciones para obtener mayor nivel de personalización de la interfaz.</p>
+<br>
+<p align="center">
+    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732401-998a2bbd-e1e5-4bd7-9bc4-ea03b699ebd0.png"/>
+</p>
+<br>
+<p align="justify">Las configuraciones de la GUI permiten realizar las siguientes personalizaciones:</p>
 <br>
 
 - [x] Configurar el idioma
 - [x] Configurar el tema
+- [x] Buscar al teclear
+- [x] La opción de búsqueda
+- [x] Activar la animación de la pantalla inicial
 - [x] Configurar la posición del titulo de los paneles
-- [x] Activar la animación de la pantalla Splash
+- [x] Visualizar la ayuda de los scripts NSE en una sola pestaña
+- [x] Seleccionar la cantidad de pestañas para visualizar la ayuda de los scripts NSE
 
 <br>
-<h3 id="Configuracion">Configuración</h3>
+<p align="justify">Las configuraciones pueden ser modificadas también desde el menú de la aplicación.</p>
+<br>
+
+<h3 id="scriptspanel">Panel Scripts</h3>
+<br>
+<p align="justify">Permite visualizar los scripts NSE ordenados por categorias.</p>
 <br>
 <p align="center">
-    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732405-26109d10-4381-4621-ad87-2a33380d79bd.png#gh-dark-mode-only"/>
-    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732401-998a2bbd-e1e5-4bd7-9bc4-ea03b699ebd0.png#gh-light-mode-only"/>
+  <img src="https://user-images.githubusercontent.com/77067446/210813328-3a5ec8f3-fa3e-4aa2-8024-05a0675e3e6e.png" title="NSEarch GUI - Panel Scripts" />
 </p>
+<br>
+<p align="justify">Al hacer click derecho sobre una categoría se pueden expandir o contraer los scripts pertenecientes a esta.</p>
+<br>
+<h4>Agregar Script a Favoritos</h4>
+<br>
+<p align="justify">Al hacer click derecho sobre un script se visualiza el menú contextual, en el cual se puede seleccionar agregar a favoritos o visualizar web del script.</p>
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/77067446/210811473-e8ec8b94-422f-4467-ac86-83771c6dc0e4.png" title="NSEarch GUI - Agregar Favorito" />
+</p>
+<br>
 
 <p align="justify"></p>
+
+<h3 id="favpanel">Panel Favoritos</h3>
+<br>
+<p align="justify">Permite gestionar el ranking y eliminar los scripts NSE favoritos.</p>
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/77067446/210815358-6592b0f0-1da6-4734-8d6a-b8da46cafae6.png" title="NSEarch GUI - Panel Favoritos" />
+</p>
+<br>
 <p align="justify"></p>
