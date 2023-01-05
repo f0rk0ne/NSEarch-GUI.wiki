@@ -19,24 +19,14 @@ La versión de consola de la aplicación tiene los siguientes comandos:
 - <a href="#update">update</a>
 - <a href="#run">run</a>
 - <a href="#history">history</a>
+- <a href="#last">last</a>
+- <a href="#clear">clear</a>
 
 <h3 id="search">Buscar</h3>
 <p align="justify">Permite buscar scripts NSE por nombre, autor y categoría.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org  | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help search
 Plugins de Nsearch                                           
                                                                
@@ -69,19 +59,7 @@ Desea ver la ayuda de algún script (0 salir/scriptid ):
 <p align="justify">Permite agregar un script NSE a favoritos y asignarle una puntuación.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help addfav
   Plugins de Nsearch                                            
                                                                 
@@ -103,19 +81,7 @@ nsearch🐉️> addfav name:https-redirect ranking:genial
 <p align="justify">Permite actualizar el ranking de los scripts favoritos.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help modfav
   Plugins de Nsearch                                               
                                                                    
@@ -136,19 +102,7 @@ nsearch🐉️> modfav name:https-redirect newranking:super-genial
 <p align="justify">Permite eliminar un script NSE de favoritos.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help delfav
   Plugins de Nsearch                            
                                                 
@@ -167,19 +121,7 @@ nsearch🐉️> delfav name:https-redirect
 <p align="justify">Lista todos los favoritos.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help showfav
   Plugins de Nsearch                                            
                                                                 
@@ -212,19 +154,7 @@ nsearch🐉️> showfav
 <p align="justify">Lista las categorías y muestra los scripts pertenecientes a estas.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help showcat
   Plugins de Nsearch                                            
                                                                 
@@ -279,19 +209,7 @@ Desea ver la ayuda de algún script (0 salir/scriptid ):
 <p align="justify">Muestra la ayuda del script NSE.</p>
 <br>
 
-```bash
- ╭───────────────────────────────────────────────────────────────────────────╮ 
- │               _   _  _____  _____                     _                   │ 
- │              | \ | |/  ___||  ___|                   | |                  │ 
- │              |  \| |\ `--. | |__    __ _  _ __   ___ | |___               │ 
- │              | . ` | `--. \|  __|  / _` || '__| / __|| '_  |              │ 
- │              | |\  |/\__/ /| |___ | (_| || |   | (__ | | | |              │ 
- │              \_| \_/\____/ \____/  \__,_||_|    \___||_| |_|              │ 
- │                                                                           │ 
- ├───────────────────────────────────────────────────────────────────────────┤ 
- │              Version 1.0 https://bit.ly/3Rv9FNL @jjtibaquira              │ 
- │              Email:🙎jko@dragonjar.org | 🙎www.dragonjar.org              │ 
- ╰───────────────────────────────────────────────────────────────────────────╯ 
+```
 nsearch🐉️> help doc
   Plugins de Nsearch                                  
                                                       
@@ -339,8 +257,138 @@ nsearch🐉️> doc https-redirect
 <p align="justify">Permite Actualizar la Base datos o descargar los scripts NSE faltantes de la web <a href="https://www.nmap.org" target="_blank">Nmap</a>.</p>
 <br>
 
+```
+nsearch🐉️> help update
+ Plugins de Nsearch                                                
+                                                                    
+  Actualiza la base de datos o descarga nuevos scripts NSE          
+                                                                    
+  db       Busca actualizaciones de la Base de datos                
+                                                                    
+  scripts  Descarga los scripts NSE faltantes de la web nmap.org    
+                                                                    
+  Uso      update db o update scripts 
+
+nsearch🐉️> update db
+                                                                                                                
+  La Base de Datos esta Actualizada !     
+
+nsearch🐉️> update scripts
+
+  No existen nuevos scripts!     
+```
+
+<br>
+<h3 id="run">Run</h3>
+<p align="justify">Ejecuta un escaneo de Nmap basado en las plantillas yaml.</p>
+
+<h4>Plantilla</h4>
+<br>
+<p align="justify">Para crear una plantilla Nmap, es necesario crear un archivo yaml y asignar el mismo nombre del archivo al ítem principal, en el ítem arguments se asignan los parámetros para el escaneo Nmap.</p>
+
+default.yaml
+```
+default:
+  arguments: '-sV -p1-5000'
+```
+
+```
+nsearch🐉️> help run
+  Plugins de Nsearch                                               
+                                                                   
+  Ejecuta nmap usando las plantillas                               
+                                                                   
+  net        Red o Host Objetivo                                   
+                                                                   
+  template   Nombre de la plantilla                                
+                                                                   
+  templates  Verifica y muestra los archivos de plantillas         
+                                                                   
+  Uso        run net:127.0.0.1 template:default o run templates  
+
+nsearch🐉️> run templates
+
+  Archivo                 Plantilla  Estado  Argumentos                                                         
+                                                                                                                
+  templates/default.yaml  default    👍      -sV -p1-5000                                                       
+                                                                                                                
+  templates/http.yaml     http       👍      -sV -p http --script "(http-*) and not (http-slowloris or          
+                                             http-brute)"                                                       
+                                                                                                                
+  templates/ping.yaml     ping       👍      -sn -v                                                             
+                                                                                                                
+  templates/ssh.yaml      ssh        👍      -sV -p ssh --script ssh2-enum-algos                                
+                                                                                                                
+  Total Archivo(s) 4 
+
+nsearch🐉️> run net:localhost template:http
+
+ ▰▰▰▰▰▰▰ Ejecutando Escaneo localhost
+
+                           Scan results for localhost                                           
+                                                                                                                
+  Nmap Version 7.70                                                                                             
+  /usr/bin/nmap -v -oX - -sV -p1-5000 localhost                                                                 
+                                                                                                                
+                                                                                                                
+  Host:  127.0.0.1                                                                                              
+  Name:localhost Type:user                                                                                      
+  State:up Reason:syn-ack ttl:0                                                                                 
+                                                                                                                
+  protocol  Port  State  Reason   ttl  Service  Service Product  cpe                                            
+  tcp       80    open   syn-ack  0    http                                                                     
+                                                                                                                
+  Nmap done at Wed Jan  4 18:53:03 2023; 1 IP address (1 host up) scanned in 7.16 seconds                       
+  Start time: Wed Jan  4 18:52:56 2023                                                                          
+  End time: Wed Jan  4 18:53:03 2023                                                                            
+  Elapsed: 7.16         
+```
+
+<br>
 <h3 id="history">Historial</h3>
 <p align="justify">Muestra el histórico de comandos ejecutados.</p>
+<br>
+
+```
+nsearch🐉️> history
+
+   1. search name:https                                                         
+                                                                                
+   2. addfav name:https-redirect ranking:genial                                 
+                                                                                
+   3. modfav name:https-redirect newranking:super-genial                        
+                                                                                
+   4. delfav name:https-redirect                                                
+                                                                                
+   5. showfav                                                                   
+                                                                                
+   6. showcat                                                                   
+                                                                                
+   7. doc https-redirect                                                        
+                                                                                
+   8. update db                                                                 
+                                                                                
+   9. update scripts                                                            
+                                                                                
+   10. doc https-redirect                                                       
+                                                                                
+   11. run templates                                                            
+                                                                                
+   12. run net:localhost template:http                                          
+                                                                                
+   13. run net:localhost template:default
+                                                                                                                                    
+Desea ejecutar algún comando ?(0 salir/histid): 
+```
+
+<br>
+<h3 id="last">last</h3>
+<p align="justify"></p>
+<br>
+
+<br>
+<h3 id=""></h3>
+<p align="justify"></p>
 <br>
 
 <h2 id="gui">GUI</h2>
