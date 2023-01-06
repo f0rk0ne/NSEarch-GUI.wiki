@@ -482,7 +482,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 <h4>Menú Acerca de</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211062403-76e73d70-a824-4218-a021-b2e907bd4e60.png" title="NSEarch GUI - Menú acerca de"/>
+<img src="https://user-images.githubusercontent.com/77067446/211113566-20b7b317-4463-435c-b6ec-308b871459a9.png" title="NSEarch GUI - Menú acerca de"/>
 <br>
 <p align="justify">1. Acerca de la aplicación</p>
 <p align="justify">2. Acerca QT 6</p>
