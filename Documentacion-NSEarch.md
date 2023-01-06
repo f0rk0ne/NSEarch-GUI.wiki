@@ -425,6 +425,8 @@ Desea ejecutar algún comando ?(0 salir/histid):
     <img title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/211041327-8ff0605a-75e7-4cff-a462-731d1130443c.png"/>
 </p>
 <br>
+<p align="justify">Opciones de configuración de la interfaz.</p>
+<br>
 
 1. Configurar el idioma
 2. Configurar el tema
@@ -436,7 +438,55 @@ Desea ejecutar algún comando ?(0 salir/histid):
 8. Seleccionar la cantidad de pestañas para visualizar la ayuda de los scripts NSE
 
 <br>
-<p align="justify">Las configuraciones pueden ser modificadas también desde el menú de la aplicación.</p>
+<h3>Menus</h4>
+<p align="justify">Las configuraciones pueden ser modificadas desde el menú de la aplicación como también actualizar la Base de datos.</p>
+<br>
+<h4>Menú App</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211053191-7fc923c9-49d7-4fb3-ae2b-1dca7a68f271.png" title="NSEarch GUI - Menú App"/>
+<br>
+<p align="justify">1. inicia la ventana de configuración de la app.</p>
+<p align="justify">2. sale de la aplicación.</p>
+<br>
+
+<h4>Menú Opciones</h4>
+<br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/77067446/211058961-0124a3ca-4124-4cde-bf5d-ec997d7e3aed.png" title="NSEarch GUI - Menú Opciones"/>
+<img src="https://user-images.githubusercontent.com/77067446/211059477-43a8c683-ef95-4b1c-aea5-3fcffd7f0f1b.png" title="NSEarch GUI - Menú Opciones"/>
+</p>
+<br>
+<p align="justify">1. Permite seleccionar el Idioma</p>
+<p align="justify">2. Permite seleccionar el Tema</p>
+<p align="justify">3. Activa/Desactiva Buscar al teclear</p>
+<p align="justify">4. Permite seleccionar el filtro de búsqueda</p>
+<p align="justify">5. Activa/Desactiva la animación al iniciar</p>
+<p align="justify">6. Activa/Desactiva el título vertical en el panel scripts y favoritos</p>
+<br>
+
+<h4>Menú Pestañas</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211059747-4de90df8-3246-423a-91ff-c36227fdbe3e.png" title="NSEarch GUI - Menú pestañas"/>
+<br>
+<p align="justify">1. Activa/Desactiva la visualización de la ayuda de los scripts en múltiples pestañas</p>
+<p align="justify">2. Selecciona la cantidad máxima de pestañas para visualizar la ayuda de los scripts, solo aplica cuando singleTab esta desactivada</p>
+<br>
+
+<h4>Menú Ventanas</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211060969-543b6dcd-6071-4098-9c75-ba43b3b6ce14.png" title="NSEarch GUI - Menú ventanas"/>
+<br>
+<p align="justify">1. Muestra/Oculta el panel scripts</p>
+<p align="justify">2. Muestra/Oculta el panel favoritos</p>
+<br>
+
+<h4>Menú Acerca de</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211062403-76e73d70-a824-4218-a021-b2e907bd4e60.png" title="NSEarch GUI - Menú acerca de"/>
+<br>
+<p align="justify">1. Acerca de la aplicación</p>
+<p align="justify">2. Acerca QT 6</p>
+<p align="justify">3. Actualizar la base de datos</p>
 <br>
 
 <h3 id="scriptspanel">Panel Scripts</h3>
