@@ -95,7 +95,7 @@ nsearch🐉️> help addfav
            o addfav name:http-ls
 
 nsearch🐉️> addfav name:https-redirect ranking:genial
-[+] https-redirect El Script se adiciono en la tabla de favoritos
+[+] El Script https-redirect se adiciono en la tabla de favoritos
 ```
 
 <br>
@@ -116,7 +116,7 @@ nsearch🐉️> help modfav
   Uso         modfav name:http newranking:genial 
 
 nsearch🐉️> modfav name:https-redirect newranking:super-genial
-[+] https-redirect El Script fue Actualizado
+[+] El Script https-redirect fue Actualizado
 ```
 
 <br>
@@ -135,7 +135,7 @@ nsearch🐉️> help delfav
   Uso   delfav name:http-ls o delfav http-ls  
 
 nsearch🐉️> delfav name:https-redirect
-  [+] https-redirect El script se elimino de los Favoritos
+  [+] El script https-redirect se elimino de los Favoritos
 ```
 
 <br>
