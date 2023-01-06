@@ -453,7 +453,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <br>
 <p align="left">
 <img src="https://user-images.githubusercontent.com/77067446/211058961-0124a3ca-4124-4cde-bf5d-ec997d7e3aed.png" title="NSEarch GUI - Menú Opciones"/>
-<img width="600" src="https://user-images.githubusercontent.com/77067446/211059477-43a8c683-ef95-4b1c-aea5-3fcffd7f0f1b.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="650" src="https://user-images.githubusercontent.com/77067446/211059477-43a8c683-ef95-4b1c-aea5-3fcffd7f0f1b.png" title="NSEarch GUI - Menú Opciones"/>
 </p>
 <br>
 <p align="justify">1. Permite seleccionar el Idioma</p>
