@@ -422,20 +422,18 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <p align="justify">La GUI fue escrita en PySide6, por lo cual se pueden configurar varias opciones para obtener mayor nivel de personalización de la interfaz.</p>
 <br>
 <p align="center">
-    <img width="400" title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/209732401-998a2bbd-e1e5-4bd7-9bc4-ea03b699ebd0.png"/>
+    <img title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/211041327-8ff0605a-75e7-4cff-a462-731d1130443c.png"/>
 </p>
 <br>
-<p align="justify">Las configuraciones de la GUI permiten realizar las siguientes personalizaciones:</p>
-<br>
 
-- [x] Configurar el idioma
-- [x] Configurar el tema
-- [x] Activar buscar al teclear
-- [x] Seleccionar la opción de búsqueda
-- [x] Activar la animación de la pantalla inicial
-- [x] Configurar la posición del titulo de los paneles
-- [x] Visualizar la ayuda de los scripts NSE en una sola pestaña
-- [x] Seleccionar la cantidad de pestañas para visualizar la ayuda de los scripts NSE
+1. Configurar el idioma
+2. Configurar el tema
+3. Activar buscar al teclear
+4. Seleccionar la opción de búsqueda
+5. Activar la animación de la pantalla inicial
+6. Configurar la posición del titulo de los paneles
+7. Visualizar la ayuda de los scripts NSE en una sola pestaña
+8. Seleccionar la cantidad de pestañas para visualizar la ayuda de los scripts NSE
 
 <br>
 <p align="justify">Las configuraciones pueden ser modificadas también desde el menú de la aplicación.</p>
