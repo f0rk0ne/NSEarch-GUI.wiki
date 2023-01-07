@@ -446,7 +446,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <br>
 <h4>Menú App</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211053191-7fc923c9-49d7-4fb3-ae2b-1dca7a68f271.png" title="NSEarch GUI - Menú App"/>
+<img src="https://user-images.githubusercontent.com/77067446/211158117-4c247091-8f46-4a59-9d6d-4cc2877efbb9.png" title="NSEarch GUI - Menú App"/>
 <br>
 <p align="justify">1. inicia la ventana de configuración de la app.</p>
 <p align="justify">2. sale de la aplicación.</p>
@@ -455,7 +455,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <h4>Menú Opciones</h4>
 <br>
 <p align="left">
-<img src="https://user-images.githubusercontent.com/77067446/211058961-0124a3ca-4124-4cde-bf5d-ec997d7e3aed.png" title="NSEarch GUI - Menú Opciones"/>
+<img src="https://user-images.githubusercontent.com/77067446/211158446-2dbaa256-0df0-4fb4-adbb-68d911c1642b.png" title="NSEarch GUI - Menú Opciones"/>
 <img width="650" src="https://user-images.githubusercontent.com/77067446/211059477-43a8c683-ef95-4b1c-aea5-3fcffd7f0f1b.png" title="NSEarch GUI - Menú Opciones"/>
 </p>
 <br>
@@ -469,7 +469,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 <h4>Menú Pestañas</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211059747-4de90df8-3246-423a-91ff-c36227fdbe3e.png" title="NSEarch GUI - Menú pestañas"/>
+<img src="https://user-images.githubusercontent.com/77067446/211158545-45b08ed3-5781-44a8-b46d-fa3aa294a72a.png" title="NSEarch GUI - Menú pestañas"/>
 <br>
 <p align="justify">1. Activa/Desactiva la visualización de la ayuda de los scripts en múltiples pestañas</p>
 <p align="justify">2. Selecciona la cantidad máxima de pestañas para visualizar la ayuda de los scripts, solo aplica cuando singleTab esta desactivada</p>
@@ -477,7 +477,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 <h4>Menú Ventanas</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211060969-543b6dcd-6071-4098-9c75-ba43b3b6ce14.png" title="NSEarch GUI - Menú ventanas"/>
+<img src="https://user-images.githubusercontent.com/77067446/211158463-99ddf6da-d531-4525-9bc6-6dd2a8740d54.png" title="NSEarch GUI - Menú ventanas"/>
 <br>
 <p align="justify">1. Muestra/Oculta el panel scripts</p>
 <p align="justify">2. Muestra/Oculta el panel favoritos</p>
@@ -485,7 +485,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 
 <h4>Menú Acerca de</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211113566-20b7b317-4463-435c-b6ec-308b871459a9.png" title="NSEarch GUI - Menú acerca de"/>
+<img src="https://user-images.githubusercontent.com/77067446/211158478-401e3767-2ce8-4087-a50b-dc67a6d1fa08.png" title="NSEarch GUI - Menú acerca de"/>
 <br>
 <p align="justify">1. Acerca de la aplicación</p>
 <p align="justify">2. Acerca QT 6</p>
