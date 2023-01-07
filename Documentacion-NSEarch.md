@@ -346,7 +346,7 @@ nsearch🐉️> run templates
                                                                                                                 
   Total Archivo(s) 4 
 
-nsearch🐉️> run net:localhost template:http
+nsearch🐉️> run net:localhost template:default
 
  ▰▰▰▰▰▰▰ Ejecutando Escaneo localhost
 
