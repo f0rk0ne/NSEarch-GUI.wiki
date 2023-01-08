@@ -418,7 +418,9 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <br>
 <p align="justify">La interfaz gráfica brinda al usuario la posibilidad de visualizar la ayuda de los scripts y administrar los favoritos desde una ventana.</p>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/210681018-e1e8a374-74fd-49ae-bc51-7b0a72ddabb4.png" title="NSEarch GUI"/>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/77067446/211212280-9d7ee88b-9d80-4de2-9a64-618bb10183bc.png" title="NSEarch GUI"/>
+</p>
 <br>
 <h3 id="Configuracion">Configuración</h3>
 <br>
