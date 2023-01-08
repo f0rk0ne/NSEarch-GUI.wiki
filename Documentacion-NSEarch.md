@@ -458,7 +458,8 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <br>
 <p align="left">
 <img src="https://user-images.githubusercontent.com/77067446/211158446-2dbaa256-0df0-4fb4-adbb-68d911c1642b.png" title="NSEarch GUI - Menú Opciones"/>
-<img width="650" src="https://user-images.githubusercontent.com/77067446/211059477-43a8c683-ef95-4b1c-aea5-3fcffd7f0f1b.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="" src="https://user-images.githubusercontent.com/77067446/211213004-c8037bf2-9c23-4f72-acf1-aad038d29aa3.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="" src="https://user-images.githubusercontent.com/77067446/211213166-ed69ad51-f978-4c7b-9606-16213ee71328.png" title="NSEarch GUI - Menú Opciones"/>
 </p>
 <br>
 <p align="justify">1. Permite seleccionar el Idioma</p>
@@ -499,7 +500,8 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <p align="justify">Permite visualizar los scripts NSE ordenados por categorias.</p>
 <br>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/77067446/210813328-3a5ec8f3-fa3e-4aa2-8024-05a0675e3e6e.png" title="NSEarch GUI - Panel Scripts" />
+  <img src="https://user-images.githubusercontent.com/77067446/211213584-770c3faa-8e17-4007-9358-34f30b40ac94.png" title="NSEarch GUI - Panel Scripts" />
+  <img src="https://user-images.githubusercontent.com/77067446/211213582-c6b11899-0a37-4013-a040-2182fc1a8319.png" title="NSEarch GUI - Panel Scripts" />
 </p>
 <br>
 <p align="justify">Al hacer click derecho sobre una categoría se pueden expandir o contraer los scripts pertenecientes a esta.</p>
@@ -509,7 +511,8 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <p align="justify">Al hacer click derecho sobre un script se visualiza el menú contextual, en el cual se puede seleccionar agregar a favoritos o visualizar web del script.</p>
 <br>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/77067446/210811473-e8ec8b94-422f-4467-ac86-83771c6dc0e4.png" title="NSEarch GUI - Agregar Favorito" />
+  <img src="https://user-images.githubusercontent.com/77067446/211213904-015703a8-fd4f-42f6-a899-e57dc54159e2.png" title="NSEarch GUI - Agregar Favorito" />
+  <img src="https://user-images.githubusercontent.com/77067446/211213903-395bffb7-0756-40c7-ab00-d9f9732ee820.png" title="NSEarch GUI - Agregar Favorito" />
 </p>
 <br>
 
@@ -520,7 +523,9 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <p align="justify">Permite gestionar el ranking y eliminar los scripts NSE favoritos.</p>
 <br>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/77067446/210815358-6592b0f0-1da6-4734-8d6a-b8da46cafae6.png" title="NSEarch GUI - Panel Favoritos" />
+  <img src="https://user-images.githubusercontent.com/77067446/211214216-d3c073c2-5d80-4948-99c8-e1bc1776bdb5.png" title="NSEarch GUI - Panel Favoritos" />
+  <img src="https://user-images.githubusercontent.com/77067446/211214215-888067c0-0ea1-4e8d-a3d3-16957d9db1c7.png" title="NSEarch GUI - Panel Favoritos" />
+  <img src="https://user-images.githubusercontent.com/77067446/211214214-660149a7-6e43-482b-9166-a17500ab721a.png" title="NSEarch GUI - Panel Favoritos" />
 </p>
 <br>
 <p align="justify"></p>
