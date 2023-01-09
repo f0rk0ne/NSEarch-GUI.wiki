@@ -457,9 +457,9 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <h4>Menú Opciones</h4>
 <br>
 <p align="left">
-<img src="https://user-images.githubusercontent.com/77067446/211158446-2dbaa256-0df0-4fb4-adbb-68d911c1642b.png" title="NSEarch GUI - Menú Opciones"/>
-<img width="" src="https://user-images.githubusercontent.com/77067446/211213004-c8037bf2-9c23-4f72-acf1-aad038d29aa3.png" title="NSEarch GUI - Menú Opciones"/>
-<img width="" src="https://user-images.githubusercontent.com/77067446/211213166-ed69ad51-f978-4c7b-9606-16213ee71328.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="290" src="https://user-images.githubusercontent.com/77067446/211158446-2dbaa256-0df0-4fb4-adbb-68d911c1642b.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="290" src="https://user-images.githubusercontent.com/77067446/211213004-c8037bf2-9c23-4f72-acf1-aad038d29aa3.png" title="NSEarch GUI - Menú Opciones"/>
+<img width="290" src="https://user-images.githubusercontent.com/77067446/211213166-ed69ad51-f978-4c7b-9606-16213ee71328.png" title="NSEarch GUI - Menú Opciones"/>
 </p>
 <br>
 <p align="justify">1. Permite seleccionar el Idioma</p>
