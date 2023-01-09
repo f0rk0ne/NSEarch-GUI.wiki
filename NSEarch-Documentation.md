@@ -456,9 +456,9 @@ Do you want to execute some command ?(0 exit/histid):
 <h4>Options Menu</h4>
 <br>
 <p align="left">
-<img width="290" src="https://user-images.githubusercontent.com/77067446/211355184-9f5b5936-182f-4007-af0d-884bb7075ffb.png" title="NSEarch GUI - Menu Options"/>
-<img width="290" src="https://user-images.githubusercontent.com/77067446/211355861-45686075-e129-4133-9e0f-e3eea2c644c0.png" title="NSEarch GUI - Menu Options"/>
-<img width="290" src="https://user-images.githubusercontent.com/77067446/211355179-660a70f6-f025-4b5b-9352-143a2cb1649f.png" title="NSEarch GUI - Menu Options"/>
+<img width="260" src="https://user-images.githubusercontent.com/77067446/211355184-9f5b5936-182f-4007-af0d-884bb7075ffb.png" title="NSEarch GUI - Menu Options"/>
+<img width="310" src="https://user-images.githubusercontent.com/77067446/211355861-45686075-e129-4133-9e0f-e3eea2c644c0.png" title="NSEarch GUI - Menu Options"/>
+<img width="310" src="https://user-images.githubusercontent.com/77067446/211355179-660a70f6-f025-4b5b-9352-143a2cb1649f.png" title="NSEarch GUI - Menu Options"/>
 </p>
 <br>
 <p align="justify">1. Allows select language</p>
