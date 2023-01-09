@@ -413,3 +413,114 @@ Do you want to execute some command ?(0 exit/histid):
 <br>
 
 <h2 id="gui">GUI</h2>
+
+<br>
+<p align="justify">Graphical interface allows users the posibility of see and manage scripts and favorites in a window.</p>
+<br>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/77067446/211228409-d7f6ca3f-d843-4565-b2c1-c0c4e03e228b.png" title="NSEarch GUI"/>
+</p>
+<br>
+<h3 id="configuration">Configuration</h3>
+<br>
+<p align="justify">GUI was written with PySide6, thus is posible configure some options to obtain more interface personalization level.</p>
+<br>
+<p align="center">
+    <img title="NSEarch GUI - Configuration" src="https://user-images.githubusercontent.com/77067446/211354433-951f7c24-158a-4519-8c47-8ed2e4fe4f2e.png"/>
+</p>
+<br>
+<p align="justify">Interface Configuration Options.</p>
+<br>
+
+1. Configure language
+2. Configure theme
+3. Active search on key pressed
+4. Select search option
+5. Active splash screen animation
+6. Configure panel title position
+7. View NSE scripts in a single tab
+8. Select tab count to view NSE scripts help
+
+<br>
+<h3>Menus</h4>
+<p align="justify">Configuration options could be modify from app menu and update database too.</p>
+<br>
+<h4>App Menu</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211354734-5079da2e-f4ed-4660-8c72-2f1c660c702a.png" title="NSEarch GUI - Menu App"/>
+<br>
+<p align="justify">1. Starts app configuration window.</p>
+<p align="justify">2. Quit application.</p>
+<br>
+
+<h4>Options Menu</h4>
+<br>
+<p align="left">
+<img src="https://user-images.githubusercontent.com/77067446/211355184-9f5b5936-182f-4007-af0d-884bb7075ffb.png" title="NSEarch GUI - Menu Options"/>
+<img src="https://user-images.githubusercontent.com/77067446/211355861-45686075-e129-4133-9e0f-e3eea2c644c0.png" title="NSEarch GUI - Menu Options"/>
+<img src="https://user-images.githubusercontent.com/77067446/211355179-660a70f6-f025-4b5b-9352-143a2cb1649f.png" title="NSEarch GUI - Menu Options"/>
+</p>
+<br>
+<p align="justify">1. Allows select language</p>
+<p align="justify">2. Allows select theme</p>
+<p align="justify">3. Enable/Disable search on key pressed</p>
+<p align="justify">4. Allows select search filter</p>
+<p align="justify">5. Enable/Disable animation at application startup</p>
+<p align="justify">6. Enable/Disable panel vertical title</p>
+<br>
+
+<h4>Tabs Menu</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211356292-9e2ac964-b6a2-4a1d-ad73-3a588398e020.png" title="NSEarch GUI - Menu tabs"/>
+<br>
+<p align="justify">1. Enable/Disable script help view in multiple tabs</p>
+<p align="justify">2. Select maximum tabs to view scripts help, applies when singleTab is disabled</p>
+<br>
+
+<h4>Windows Menu</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211356382-73f7e733-0160-48f0-8a38-b8ac236c4f19.png" title="NSEarch GUI - Menu windows"/>
+<br>
+<p align="justify">1. Show/Hide script panel</p>
+<p align="justify">2. Show/Hide favorites panel</p>
+<br>
+
+<h4>About Menu</h4>
+<br>
+<img src="https://user-images.githubusercontent.com/77067446/211356485-b6532f60-b7bf-42b3-b4e0-b1e02fcc35d7.png" title="NSEarch GUI - Menu about"/>
+<br>
+<p align="justify">1. About Application</p>
+<p align="justify">2. About QT 6</p>
+<p align="justify">3. Update Database</p>
+<br>
+
+<h3 id="scriptspanel">Scripts panel</h3>
+<br>
+<p align="justify">Allows view NSE scripts ordered by categories.</p>
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/77067446/211229792-878c636a-74ac-4978-b65f-30bb6bb4bdd0.png" title="NSEarch GUI - Scripts Panel" />
+  <img src="https://user-images.githubusercontent.com/77067446/211229794-ac089972-59a7-4d7f-b6b7-596abbfbc6a2.png" title="NSEarch GUI - Scripts Panel" />
+</p>
+<br>
+<p align="justify">On right clicks over a category, shows menu expand and collapse category.</p>
+<br>
+<h4>Add Favorite</h4>
+<br>
+<p align="justify">On right clicks over a script, could select add to favorites or visit script webpage.</p>
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/77067446/211230712-269c566b-0a56-4ebc-b5d8-db08d1677e37.png" title="NSEarch GUI - Add Favorite" />
+  <img src="https://user-images.githubusercontent.com/77067446/211230714-3fc47bda-557e-4f78-900d-a0955cb9265d.png" title="NSEarch GUI - Add Favorite" />
+</p>
+<br>
+
+<h3 id="favpanel">Favorites Panel</h3>
+<br>
+<p align="justify">Allows manage favorites ranking and delete favorite NSE scripts.</p>
+<br>
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/77067446/211232199-cd38e1b3-554c-4bd4-962d-25ce5e633549.png" title="NSEarch GUI - Favorites Panel" />
+  <img src="https://user-images.githubusercontent.com/77067446/211232395-decd71a3-75ab-4ebf-8a1a-41ebe8aa63de.png" title="NSEarch GUI - Favorites Panel" />
+  <img src="https://user-images.githubusercontent.com/77067446/211232197-2f00c7f8-c02e-4888-8196-9650911f06c5.png" title="NSEarch GUI - Favorites Panel" />
+</p>
