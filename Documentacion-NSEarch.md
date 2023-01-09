@@ -427,7 +427,7 @@ Desea ejecutar algún comando ?(0 salir/histid):
 <p align="justify">La GUI fue escrita en PySide6, por lo cual se pueden configurar varias opciones para obtener mayor nivel de personalización de la interfaz.</p>
 <br>
 <p align="center">
-    <img title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/211212592-2409e76f-9802-4a6a-8558-d512e2bb8642.png"/>
+    <img title="NSEarch GUI - Configuración" src="https://user-images.githubusercontent.com/77067446/211041327-8ff0605a-75e7-4cff-a462-731d1130443c.png"/>
 </p>
 <br>
 <p align="justify">Opciones de configuración de la interfaz.</p>
