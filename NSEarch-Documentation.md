@@ -456,9 +456,9 @@ Do you want to execute some command ?(0 exit/histid):
 <h4>Options Menu</h4>
 <br>
 <p align="left">
-<img src="https://user-images.githubusercontent.com/77067446/211355184-9f5b5936-182f-4007-af0d-884bb7075ffb.png" title="NSEarch GUI - Menu Options"/>
-<img src="https://user-images.githubusercontent.com/77067446/211355861-45686075-e129-4133-9e0f-e3eea2c644c0.png" title="NSEarch GUI - Menu Options"/>
-<img src="https://user-images.githubusercontent.com/77067446/211355179-660a70f6-f025-4b5b-9352-143a2cb1649f.png" title="NSEarch GUI - Menu Options"/>
+<img width="320" src="https://user-images.githubusercontent.com/77067446/211355184-9f5b5936-182f-4007-af0d-884bb7075ffb.png" title="NSEarch GUI - Menu Options"/>
+<img width="320" src="https://user-images.githubusercontent.com/77067446/211355861-45686075-e129-4133-9e0f-e3eea2c644c0.png" title="NSEarch GUI - Menu Options"/>
+<img width="320" src="https://user-images.githubusercontent.com/77067446/211355179-660a70f6-f025-4b5b-9352-143a2cb1649f.png" title="NSEarch GUI - Menu Options"/>
 </p>
 <br>
 <p align="justify">1. Allows select language</p>
@@ -520,7 +520,7 @@ Do you want to execute some command ?(0 exit/histid):
 <p align="justify">Allows manage favorites ranking and delete favorite NSE scripts.</p>
 <br>
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/77067446/211232199-cd38e1b3-554c-4bd4-962d-25ce5e633549.png" title="NSEarch GUI - Favorites Panel" />
-  <img src="https://user-images.githubusercontent.com/77067446/211232395-decd71a3-75ab-4ebf-8a1a-41ebe8aa63de.png" title="NSEarch GUI - Favorites Panel" />
-  <img src="https://user-images.githubusercontent.com/77067446/211232197-2f00c7f8-c02e-4888-8196-9650911f06c5.png" title="NSEarch GUI - Favorites Panel" />
+  <img width="320" src="https://user-images.githubusercontent.com/77067446/211232199-cd38e1b3-554c-4bd4-962d-25ce5e633549.png" title="NSEarch GUI - Favorites Panel" />
+  <img width="320" src="https://user-images.githubusercontent.com/77067446/211232395-decd71a3-75ab-4ebf-8a1a-41ebe8aa63de.png" title="NSEarch GUI - Favorites Panel" />
+  <img width="320" src="https://user-images.githubusercontent.com/77067446/211232197-2f00c7f8-c02e-4888-8196-9650911f06c5.png" title="NSEarch GUI - Favorites Panel" />
 </p>
