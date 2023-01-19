@@ -471,7 +471,7 @@ Do you want to execute some command ?(0 exit/histid):
 
 <h4>Tabs Menu</h4>
 <br>
-<img src="https://user-images.githubusercontent.com/77067446/211356292-9e2ac964-b6a2-4a1d-ad73-3a588398e020.png" title="NSEarch GUI - Menu tabs"/>
+<img src="https://user-images.githubusercontent.com/77067446/213586266-30789ad0-86ff-4272-84d0-8acdc1f4f227.png" title="NSEarch GUI - Menu tabs"/>
 <br>
 <p align="justify">1. Enable/Disable script help view in multiple tabs</p>
 <p align="justify">2. Select maximum tabs to view scripts help, applies when singleTab is disabled</p>
