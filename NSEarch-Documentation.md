@@ -1,5 +1,7 @@
 <h1>Nmap Script Engine Search</h1>
 <br>
+<p align="justify">Is a fork for NSEarch app written by <a href="https://github.com/jtibaquira/nsearch">Jacobo Tibaquira</a> of <a href="https://www.dragonjar.org">DragonJAR</a> community, now includes a Graphical Interface and new commands.
+</p>
 <p aling="justify">Next you could find app features description.</p>
 
 - <a href="#console">NSEarch Console</a>
