@@ -1,4 +1,5 @@
 <h1>Motor de búsqueda de scripts Nmap</h1>
+<p align="justify">Es un fork de la aplicación NSEarch de <a href="https://github.com/jtibaquira/nsearch">Jacobo Tibaquirá</a> de la comunidad <a href="https://www.dragonjar.org">DragonJAR</a>, el cual integra una interfaz gráfica y agrega nuevos comandos.</o>
 <br>
 <p aling="justify">A continuación encuentra una descripción de las funcionalidades de la aplicación.</p>
 
